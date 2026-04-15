@@ -331,8 +331,8 @@ document.addEventListener('DOMContentLoaded', () => {
     if (currentFormData.phone) {
       detailsHTML += `<div class="thankyou-detail-row"><span class="td-label">Phone</span><span class="td-value">${maskPhone(currentFormData.phone)}</span></div>`;
     }
-    if (currentFormData.email) {
-      detailsHTML += `<div class="thankyou-detail-row"><span class="td-label">Email</span><span class="td-value">${currentFormData.email}</span></div>`;
+    if (currentFormData.city) {
+      detailsHTML += `<div class="thankyou-detail-row"><span class="td-label">City</span><span class="td-value">${currentFormData.city}</span></div>`;
     }
     if (currentFormData.size) {
       detailsHTML += `<div class="thankyou-detail-row"><span class="td-label">Size</span><span class="td-value">${currentFormData.size}</span></div>`;
@@ -366,7 +366,7 @@ document.addEventListener('DOMContentLoaded', () => {
       currentFormData = {
         name: formData.get('name') || '',
         phone: formData.get('phone') || '',
-        email: formData.get('email') || '',
+        city: formData.get('city') || '',
         size: formData.get('size') || '',
         message: formData.get('message') || ''
       };
